@@ -1,0 +1,804 @@
+{
+  "schema": 2,
+  "id": "bark",
+  "name": "Bark",
+  "parameters": [
+    {
+      "id": "bite",
+      "label": "Bark",
+      "slot": 0,
+      "default": 0.47999511703848385,
+      "unit": "none",
+      "caption": "stock00to99",
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    {
+      "id": "voicing",
+      "label": "Voicing",
+      "slot": 1,
+      "default": 0.500015259254738,
+      "unit": "none",
+      "caption": "stock00to99",
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    {
+      "id": "drive",
+      "label": "Drive",
+      "slot": 2,
+      "default": 0.0,
+      "unit": "none",
+      "caption": "stock00to99",
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    {
+      "id": "tremolo",
+      "label": "Tremolo",
+      "slot": 3,
+      "default": 0.0,
+      "unit": "none",
+      "caption": "stock00to99",
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    {
+      "id": "piano",
+      "label": "Model",
+      "slot": 4,
+      "default": 0.75,
+      "unit": "none",
+      "caption": "enumLabel",
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          {
+            "id": "mkI",
+            "label": "Mk I"
+          },
+          {
+            "id": "wurli",
+            "label": "200A"
+          },
+          {
+            "id": "pianet",
+            "label": "Pianet"
+          },
+          {
+            "id": "cp",
+            "label": "CP80"
+          },
+          {
+            "id": "mkV",
+            "label": "Mk V"
+          },
+          {
+            "id": "reed",
+            "label": "140B"
+          }
+        ]
+      },
+      "control": 0
+    },
+    {
+      "id": "mallet",
+      "label": "Mallet",
+      "slot": 5,
+      "default": 0.125,
+      "unit": "none",
+      "caption": "enumLabel",
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          {
+            "id": "original",
+            "label": "Orig"
+          },
+          {
+            "id": "felt",
+            "label": "Felt"
+          },
+          {
+            "id": "wood",
+            "label": "Wood"
+          },
+          {
+            "id": "metal",
+            "label": "Metal"
+          }
+        ]
+      },
+      "control": 1
+    },
+    {
+      "id": "rig",
+      "label": "Rig",
+      "slot": 6,
+      "default": 0.16666666666666666,
+      "unit": "none",
+      "caption": "enumLabel",
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          {
+            "id": "di",
+            "label": "DI"
+          },
+          {
+            "id": "suitcase",
+            "label": "Suit"
+          },
+          {
+            "id": "combo",
+            "label": "Combo"
+          }
+        ]
+      },
+      "control": 2
+    },
+    {
+      "id": "motion",
+      "label": "Trem",
+      "slot": 7,
+      "default": 0.75,
+      "unit": "none",
+      "caption": "enumLabel",
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          {
+            "id": "mono",
+            "label": "Mono"
+          },
+          {
+            "id": "stereo",
+            "label": "Stereo"
+          }
+        ]
+      },
+      "control": 3
+    }
+  ],
+  "presets": {
+    "Mk V Open": {
+      "bite": 0.47999511703848385,
+      "voicing": 0.500015259254738,
+      "drive": 0.0,
+      "tremolo": 0.0,
+      "piano": 0.75,
+      "mallet": 0.125,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.500015259254738,
+      "decay": 0.500015259254738,
+      "mechanics": 0.5,
+      "rate": 0.35999633777886286,
+      "edition": 0.16666666666666666,
+      "velocity": 0.79
+    },
+    "Mk V Suitcase": {
+      "bite": 0.5353556932279427,
+      "voicing": 0.3939329203161718,
+      "drive": 0.27271340067751093,
+      "tremolo": 0.46464430677205726,
+      "piano": 0.75,
+      "mallet": 0.125,
+      "rig": 0.5,
+      "motion": 0.75,
+      "touch": 0.5353556932279427,
+      "decay": 0.565660573137608,
+      "mechanics": 0.5,
+      "rate": 0.4141361735892819,
+      "edition": 0.16666666666666666,
+      "velocity": 0.79
+    },
+    "Mk V Edge": {
+      "bite": 0.6464735862300485,
+      "voicing": 0.6161687063203833,
+      "drive": 0.575762199774163,
+      "tremolo": 0.0,
+      "piano": 0.75,
+      "mallet": 0.125,
+      "rig": 0.8333333333333334,
+      "motion": 0.25,
+      "touch": 0.5959654530472732,
+      "decay": 0.40403454695272684,
+      "mechanics": 0.5,
+      "rate": 0.36362804040650654,
+      "edition": 0.16666666666666666,
+      "velocity": 0.79
+    },
+    "Mk I Velvet": {
+      "bite": 0.40403454695272684,
+      "voicing": 0.40403454695272684,
+      "drive": 0.0707113864558855,
+      "tremolo": 0.0,
+      "piano": 0.08333333333333333,
+      "mallet": 0.375,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.6161687063203833,
+      "decay": 0.6262703329569383,
+      "mechanics": 0.5,
+      "rate": 0.36362804040650654,
+      "edition": 0.16666666666666666,
+      "velocity": 0.79
+    },
+    "Wurli Club": {
+      "bite": 0.565660573137608,
+      "voicing": 0.4848475600451674,
+      "drive": 0.3939329203161718,
+      "tremolo": 0.27271340067751093,
+      "piano": 0.25,
+      "mallet": 0.125,
+      "rig": 0.8333333333333334,
+      "motion": 0.25,
+      "touch": 0.5050508133182775,
+      "decay": 0.434339426862392,
+      "mechanics": 0.5,
+      "rate": 0.44444105349894714,
+      "edition": 0.16666666666666666,
+      "velocity": 0.79
+    },
+    "Pianet Pluck": {
+      "bite": 0.5151524399548326,
+      "voicing": 0.5555589465010529,
+      "drive": 0.0,
+      "tremolo": 0.0,
+      "piano": 0.4166666666666667,
+      "mallet": 0.125,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5858638264107181,
+      "decay": 0.32322153386028624,
+      "mechanics": 0.5,
+      "rate": 0.36362804040650654,
+      "edition": 0.16666666666666666,
+      "velocity": 0.79
+    },
+    "CP80 Studio": {
+      "bite": 0.4545426801355022,
+      "voicing": 0.49494918668172244,
+      "drive": 0.0,
+      "tremolo": 0.0,
+      "piano": 0.5833333333333334,
+      "mallet": 0.125,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5555589465010529,
+      "decay": 0.575762199774163,
+      "mechanics": 0.5,
+      "rate": 0.36362804040650654,
+      "edition": 0.16666666666666666,
+      "velocity": 0.79
+    },
+    "140B Line": {
+      "bite": 0.47999511703848385,
+      "voicing": 0.500015259254738,
+      "drive": 0.0,
+      "tremolo": 0.0,
+      "piano": 0.9166666666666666,
+      "mallet": 0.125,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.500015259254738,
+      "decay": 0.500015259254738,
+      "mechanics": 0.5,
+      "rate": 0.35999633777886286,
+      "edition": 0.16666666666666666,
+      "velocity": 0.79
+    },
+    "140B Velvet": {
+      "bite": 0.3030182805871761,
+      "voicing": 0.434339426862392,
+      "drive": 0.12121951963866084,
+      "tremolo": 0.18182927945799127,
+      "piano": 0.9166666666666666,
+      "mallet": 0.375,
+      "rig": 0.5,
+      "motion": 0.75,
+      "touch": 0.565660573137608,
+      "decay": 0.6868800927762688,
+      "mechanics": 0.5,
+      "rate": 0.3131199072237312,
+      "edition": 0.16666666666666666,
+      "velocity": 0.79
+    },
+    "140B Radio": {
+      "bite": 0.6666768395031587,
+      "voicing": 0.5555589465010529,
+      "drive": 0.44444105349894714,
+      "tremolo": 0.36362804040650654,
+      "piano": 0.9166666666666666,
+      "mallet": 0.125,
+      "rig": 0.8333333333333334,
+      "motion": 0.25,
+      "touch": 0.565660573137608,
+      "decay": 0.49494918668172244,
+      "mechanics": 0.5,
+      "rate": 0.5555589465010529,
+      "edition": 0.16666666666666666,
+      "velocity": 0.79
+    },
+    "Smoked Tines v17": {
+      "bite": 0.4900051881466109,
+      "voicing": 0.41999572740867336,
+      "drive": 0.4499954222235786,
+      "tremolo": 0.0,
+      "piano": 0.08333333333333333,
+      "mallet": 0.125,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.5,
+      "velocity": 0.79
+    },
+    "Velvet Tide v17": {
+      "bite": 0.749992370372631,
+      "voicing": 0.2999969481490524,
+      "drive": 0.7700125125888851,
+      "tremolo": 0.8600115970336009,
+      "piano": 0.08333333333333333,
+      "mallet": 0.375,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.5,
+      "velocity": 0.79
+    },
+    "Redline Reed v17": {
+      "bite": 0.9100009155552843,
+      "voicing": 0.6700033570360424,
+      "drive": 0.7900021362956633,
+      "tremolo": 0.0,
+      "piano": 0.25,
+      "mallet": 0.125,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.5,
+      "velocity": 0.79
+    },
+    "Reed Clav v17": {
+      "bite": 0.2899868770409253,
+      "voicing": 0.8200018311105686,
+      "drive": 0.9400006103701896,
+      "tremolo": 0.0,
+      "piano": 0.25,
+      "mallet": 0.625,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.5,
+      "velocity": 0.79
+    },
+    "Finger Pop v17": {
+      "bite": 0.500015259254738,
+      "voicing": 0.6899929807428206,
+      "drive": 0.880001220740379,
+      "tremolo": 0.17999816888943143,
+      "piano": 0.4166666666666667,
+      "mallet": 0.125,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.5,
+      "velocity": 0.79
+    },
+    "Steel Rebound v17": {
+      "bite": 0.7799920651875363,
+      "voicing": 0.17999816888943143,
+      "drive": 0.9155552842799157,
+      "tremolo": 0.0,
+      "piano": 0.4166666666666667,
+      "mallet": 0.875,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.5,
+      "velocity": 0.79
+    },
+    "Stage Eighty v17": {
+      "bite": 0.5900143436994537,
+      "voicing": 0.4699850459303568,
+      "drive": 0.5699942014831996,
+      "tremolo": 0.0,
+      "piano": 0.5833333333333334,
+      "mallet": 0.125,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.5,
+      "velocity": 0.79
+    },
+    "Felt Room v17": {
+      "bite": 0.20999786370433668,
+      "voicing": 0.2599871822260201,
+      "drive": 0.31998657185583057,
+      "tremolo": 0.0,
+      "piano": 0.5833333333333334,
+      "mallet": 0.375,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.5,
+      "velocity": 0.79
+    },
+    "Smoked Tines v10": {
+      "bite": 0.4900051881466109,
+      "voicing": 0.41999572740867336,
+      "drive": 0.4499954222235786,
+      "tremolo": 0.0,
+      "piano": 0.08333333333333333,
+      "mallet": 0.125,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.8333333333333334,
+      "velocity": 0.79
+    },
+    "Velvet Tide v10": {
+      "bite": 0.749992370372631,
+      "voicing": 0.2999969481490524,
+      "drive": 0.7700125125888851,
+      "tremolo": 0.8600115970336009,
+      "piano": 0.08333333333333333,
+      "mallet": 0.375,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.8333333333333334,
+      "velocity": 0.79
+    },
+    "Redline Reed v10": {
+      "bite": 0.9100009155552843,
+      "voicing": 0.6700033570360424,
+      "drive": 0.7900021362956633,
+      "tremolo": 0.0,
+      "piano": 0.25,
+      "mallet": 0.125,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.8333333333333334,
+      "velocity": 0.79
+    },
+    "Reed Clav v10": {
+      "bite": 0.2899868770409253,
+      "voicing": 0.8200018311105686,
+      "drive": 0.9400006103701896,
+      "tremolo": 0.0,
+      "piano": 0.25,
+      "mallet": 0.625,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.8333333333333334,
+      "velocity": 0.79
+    },
+    "Finger Pop v10": {
+      "bite": 0.500015259254738,
+      "voicing": 0.6899929807428206,
+      "drive": 0.880001220740379,
+      "tremolo": 0.17999816888943143,
+      "piano": 0.4166666666666667,
+      "mallet": 0.125,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.8333333333333334,
+      "velocity": 0.79
+    },
+    "Rebound Bass v10": {
+      "bite": 0.7799920651875363,
+      "voicing": 0.17999816888943143,
+      "drive": 0.9599902340769677,
+      "tremolo": 0.0,
+      "piano": 0.4166666666666667,
+      "mallet": 0.875,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.8333333333333334,
+      "velocity": 0.79
+    },
+    "Stage Eighty v10": {
+      "bite": 0.5900143436994537,
+      "voicing": 0.4699850459303568,
+      "drive": 0.5699942014831996,
+      "tremolo": 0.0,
+      "piano": 0.5833333333333334,
+      "mallet": 0.125,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.8333333333333334,
+      "velocity": 0.79
+    },
+    "Felt Room v10": {
+      "bite": 0.880001220740379,
+      "voicing": 0.38999603259376814,
+      "drive": 0.7199926755577257,
+      "tremolo": 0.23999755851924193,
+      "piano": 0.5833333333333334,
+      "mallet": 0.375,
+      "rig": 0.16666666666666666,
+      "motion": 0.75,
+      "touch": 0.5,
+      "decay": 0.5,
+      "mechanics": 0.5,
+      "rate": 0.36,
+      "edition": 0.8333333333333334,
+      "velocity": 0.79
+    }
+  },
+  "resources": {
+    "voiceBytes": 1312,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "outputGainDb": 6.02,
+    "display": {
+      "stateBytes": 32,
+      "stateAlignment": 4,
+      "paths": 0,
+      "points": 0,
+      "nodes": 419,
+      "texts": 26,
+      "palette": 16
+    },
+    "stereoOutput": 1,
+    "releaseCallback": 1
+  },
+  "press": "page",
+  "savedOrder": {
+    "parameters": [
+      [
+        "bite",
+        false,
+        []
+      ],
+      [
+        "voicing",
+        false,
+        []
+      ],
+      [
+        "drive",
+        false,
+        []
+      ],
+      [
+        "tremolo",
+        false,
+        []
+      ],
+      [
+        "piano",
+        false,
+        [
+          "mkI",
+          "wurli",
+          "pianet",
+          "cp",
+          "mkV",
+          "reed"
+        ]
+      ],
+      [
+        "mallet",
+        false,
+        [
+          "original",
+          "felt",
+          "wood",
+          "metal"
+        ]
+      ],
+      [
+        "rig",
+        false,
+        [
+          "di",
+          "suitcase",
+          "combo"
+        ]
+      ],
+      [
+        "motion",
+        false,
+        [
+          "mono",
+          "stereo"
+        ]
+      ]
+    ],
+    "shift": [
+      [
+        "touch",
+        false,
+        []
+      ],
+      [
+        "decay",
+        false,
+        []
+      ],
+      [
+        "mechanics",
+        false,
+        []
+      ],
+      [
+        "rate",
+        false,
+        []
+      ],
+      [
+        "edition",
+        false,
+        [
+          "current",
+          "steel",
+          "classic"
+        ]
+      ],
+      [
+        "velocity",
+        false,
+        []
+      ]
+    ]
+  },
+  "shift": [
+    {
+      "id": "touch",
+      "label": "Touch",
+      "slot": 0,
+      "default": 0.500015259254738,
+      "unit": "none",
+      "caption": "stock00to99",
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    {
+      "id": "decay",
+      "label": "Decay",
+      "slot": 1,
+      "default": 0.500015259254738,
+      "unit": "none",
+      "caption": "stock00to99",
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    {
+      "id": "mechanics",
+      "label": "Mech",
+      "slot": 2,
+      "default": 0.5,
+      "unit": "none",
+      "caption": "stock00to99",
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    {
+      "id": "rate",
+      "label": "Rate",
+      "slot": 3,
+      "default": 0.35999633777886286,
+      "unit": "none",
+      "caption": "stock00to99",
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    {
+      "id": "edition",
+      "label": "Edition",
+      "slot": 4,
+      "default": 0.16666666666666666,
+      "unit": "none",
+      "caption": "enumLabel",
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          {
+            "id": "current",
+            "label": "v32"
+          },
+          {
+            "id": "steel",
+            "label": "v17"
+          },
+          {
+            "id": "classic",
+            "label": "v10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "velocity",
+      "label": "Strike",
+      "slot": 5,
+      "default": 0.79,
+      "unit": "none",
+      "caption": "value",
+      "mapping": {
+        "kind": "linear",
+        "minimum": 1,
+        "maximum": 127
+      }
+    }
+  ]
+}

@@ -1,0 +1,1334 @@
+{
+  "32": [
+    {
+      "op1f_engine": "bark",
+      "name": "mk v open",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        15728,
+        16384,
+        0,
+        0,
+        16384,
+        16384,
+        28800,
+        11796
+      ],
+      "adsr": [
+        64,
+        9600,
+        32767,
+        9000,
+        4000,
+        64,
+        5117,
+        18000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "fx_type": "spring",
+      "lfo_active": false,
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo"
+    },
+    {
+      "op1f_engine": "bark",
+      "name": "mk v suitcase",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        17542,
+        12908,
+        8936,
+        15225,
+        17542,
+        18535,
+        29056,
+        13570
+      ],
+      "adsr": [
+        64,
+        9600,
+        32767,
+        9000,
+        4000,
+        64,
+        5117,
+        18000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "fx_type": "spring",
+      "lfo_active": false,
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo"
+    },
+    {
+      "op1f_engine": "bark",
+      "name": "mk v edge",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        21183,
+        20190,
+        18866,
+        0,
+        19528,
+        13239,
+        12928,
+        11915
+      ],
+      "adsr": [
+        64,
+        9600,
+        32767,
+        9000,
+        4000,
+        64,
+        5117,
+        18000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "fx_type": "spring",
+      "lfo_active": false,
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo"
+    },
+    {
+      "op1f_engine": "bark",
+      "name": "mk i velvet",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        13239,
+        13239,
+        2317,
+        0,
+        20190,
+        20521,
+        17536,
+        11915
+      ],
+      "adsr": [
+        64,
+        9600,
+        32767,
+        9000,
+        4000,
+        64,
+        5117,
+        18000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "fx_type": "spring",
+      "lfo_active": false,
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo"
+    },
+    {
+      "op1f_engine": "bark",
+      "name": "wurli club",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        18535,
+        15887,
+        12908,
+        8936,
+        16549,
+        14232,
+        8576,
+        14563
+      ],
+      "adsr": [
+        64,
+        9600,
+        32767,
+        9000,
+        4000,
+        64,
+        5117,
+        18000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "fx_type": "spring",
+      "lfo_active": false,
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo"
+    },
+    {
+      "op1f_engine": "bark",
+      "name": "pianet pluck",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        16880,
+        18204,
+        0,
+        0,
+        19197,
+        10591,
+        17024,
+        11915
+      ],
+      "adsr": [
+        64,
+        9600,
+        32767,
+        9000,
+        4000,
+        64,
+        5117,
+        18000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "fx_type": "spring",
+      "lfo_active": false,
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo"
+    },
+    {
+      "op1f_engine": "bark",
+      "name": "cp80 studio",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        14894,
+        16218,
+        0,
+        0,
+        18204,
+        18866,
+        17280,
+        11915
+      ],
+      "adsr": [
+        64,
+        9600,
+        32767,
+        9000,
+        4000,
+        64,
+        5117,
+        18000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "fx_type": "spring",
+      "lfo_active": false,
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo"
+    },
+    {
+      "op1f_engine": "bark",
+      "name": "140b line",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        15728,
+        16384,
+        0,
+        0,
+        16384,
+        16384,
+        28736,
+        11796
+      ],
+      "adsr": [
+        64,
+        9600,
+        32767,
+        9000,
+        4000,
+        64,
+        5117,
+        18000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "fx_type": "spring",
+      "lfo_active": false,
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo"
+    },
+    {
+      "op1f_engine": "bark",
+      "name": "140b velvet",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        9929,
+        14232,
+        3972,
+        5958,
+        18535,
+        22507,
+        30016,
+        10260
+      ],
+      "adsr": [
+        64,
+        9600,
+        32767,
+        9000,
+        4000,
+        64,
+        5117,
+        18000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "fx_type": "spring",
+      "lfo_active": false,
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo"
+    },
+    {
+      "op1f_engine": "bark",
+      "name": "140b radio",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        21845,
+        18204,
+        14563,
+        11915,
+        18535,
+        16218,
+        12864,
+        18204
+      ],
+      "adsr": [
+        64,
+        9600,
+        32767,
+        9000,
+        4000,
+        64,
+        5117,
+        18000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "fx_type": "spring",
+      "lfo_active": false,
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo"
+    }
+  ],
+  "17": [
+    {
+      "name": "smoked tines",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        13762,
+        14745,
+        16056,
+        0,
+        4096,
+        0,
+        32767,
+        8192
+      ],
+      "adsr": [
+        64,
+        16064,
+        32767,
+        10688,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": false,
+      "fx_type": "spring",
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    },
+    {
+      "name": "velvet tide",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        9830,
+        25231,
+        24575,
+        28180,
+        4096,
+        0,
+        8192,
+        8192
+      ],
+      "adsr": [
+        128,
+        16320,
+        30400,
+        14720,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": false,
+      "fx_type": "spring",
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    },
+    {
+      "name": "redline reed",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        21954,
+        25886,
+        29818,
+        0,
+        12288,
+        0,
+        32767,
+        8192
+      ],
+      "adsr": [
+        64,
+        16064,
+        32767,
+        10688,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": false,
+      "fx_type": "spring",
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    },
+    {
+      "name": "reed clav",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        26869,
+        30801,
+        9502,
+        0,
+        12288,
+        0,
+        24576,
+        8192
+      ],
+      "adsr": [
+        64,
+        6930,
+        11680,
+        4080,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": false,
+      "fx_type": "spring",
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    },
+    {
+      "name": "finger pop",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        22609,
+        28835,
+        16384,
+        5898,
+        20480,
+        0,
+        32767,
+        8192
+      ],
+      "adsr": [
+        64,
+        16064,
+        32767,
+        10688,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": false,
+      "fx_type": "spring",
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    },
+    {
+      "name": "steel rebound",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": -1,
+      "knobs": [
+        5898,
+        30000,
+        25558,
+        0,
+        20480,
+        0,
+        16384,
+        8192
+      ],
+      "adsr": [
+        64,
+        14400,
+        26000,
+        3840,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": false,
+      "fx_type": "spring",
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    },
+    {
+      "name": "stage eighty",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        15400,
+        18677,
+        19333,
+        0,
+        28672,
+        0,
+        32767,
+        8192
+      ],
+      "adsr": [
+        64,
+        16064,
+        32767,
+        10688,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": false,
+      "fx_type": "spring",
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    },
+    {
+      "name": "felt room",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        8519,
+        10485,
+        6881,
+        0,
+        28672,
+        0,
+        8192,
+        8192
+      ],
+      "adsr": [
+        192,
+        16320,
+        30800,
+        11008,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": true,
+      "fx_type": "spring",
+      "fx_params": [
+        12000,
+        9000,
+        16000,
+        2949,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    }
+  ],
+  "10": [
+    {
+      "name": "smoked tines",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        13762,
+        14745,
+        16056,
+        0,
+        4096,
+        0,
+        32767,
+        8192
+      ],
+      "adsr": [
+        64,
+        16064,
+        32767,
+        10688,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": false,
+      "fx_type": "spring",
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    },
+    {
+      "name": "velvet tide",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        9830,
+        25231,
+        24575,
+        28180,
+        4096,
+        0,
+        8192,
+        8192
+      ],
+      "adsr": [
+        128,
+        16320,
+        30400,
+        14720,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": false,
+      "fx_type": "spring",
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    },
+    {
+      "name": "redline reed",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        21954,
+        25886,
+        29818,
+        0,
+        12288,
+        0,
+        32767,
+        8192
+      ],
+      "adsr": [
+        64,
+        16064,
+        32767,
+        10688,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": false,
+      "fx_type": "spring",
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    },
+    {
+      "name": "reed clav",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        26869,
+        30801,
+        9502,
+        0,
+        12288,
+        0,
+        24576,
+        8192
+      ],
+      "adsr": [
+        64,
+        6930,
+        11680,
+        4080,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": false,
+      "fx_type": "spring",
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    },
+    {
+      "name": "finger pop",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        22609,
+        28835,
+        16384,
+        5898,
+        20480,
+        0,
+        32767,
+        8192
+      ],
+      "adsr": [
+        64,
+        16064,
+        32767,
+        10688,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": false,
+      "fx_type": "spring",
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    },
+    {
+      "name": "rebound bass",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": -1,
+      "knobs": [
+        5898,
+        31456,
+        25558,
+        0,
+        20480,
+        0,
+        16384,
+        8192
+      ],
+      "adsr": [
+        64,
+        14400,
+        26000,
+        3840,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": false,
+      "fx_type": "spring",
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    },
+    {
+      "name": "stage eighty",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        15400,
+        18677,
+        19333,
+        0,
+        28672,
+        0,
+        32767,
+        8192
+      ],
+      "adsr": [
+        64,
+        16064,
+        32767,
+        10688,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": false,
+      "fx_type": "spring",
+      "fx_params": [
+        12672,
+        16448,
+        3584,
+        6663,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    },
+    {
+      "name": "felt room",
+      "type": "dsynth",
+      "synth_version": 3,
+      "octave": 0,
+      "knobs": [
+        12779,
+        23592,
+        28835,
+        7864,
+        28672,
+        0,
+        8192,
+        8192
+      ],
+      "adsr": [
+        192,
+        16320,
+        30800,
+        16320,
+        2048,
+        64,
+        5117,
+        24575
+      ],
+      "fx_active": true,
+      "fx_type": "spring",
+      "fx_params": [
+        12000,
+        9000,
+        16000,
+        12000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_active": false,
+      "lfo_type": "tremolo",
+      "lfo_params": [
+        4773,
+        -26,
+        264,
+        12409,
+        0,
+        0,
+        0,
+        0
+      ],
+      "op1f_engine": "bark"
+    }
+  ]
+}

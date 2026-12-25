@@ -1,0 +1,961 @@
+// Bark 32 by midnight94. Modified for OP-XY SDK 2. See LICENSE and UPSTREAM.md.
+#pragma once
+namespace bark::tone {
+inline void tines(Block& ctx, u32, u32, u32 arg2) {
+    bool CC = false;
+    u32 B0 = 0, B1 = 0, B2 = 0, B3 = 0, FP = 0, I0 = 0, I1 = 0, I2 = 0, I3 = 0, M1 = 0, M2 = 0, M3 = 0, P0 = 0, P1 = 0, P2 = 0, P3 = 0, P4 = 0, R0 = 0, R1 = 0, R2 = 0, R3 = 0, R4 = 0, R5 = 0, R6 = 0, R7 = 0, remaining = 0;
+    u32 scratch[32]{};
+    R2 = arg2;
+    R3 = ctx.block[9];
+    CC = (R3 & 4u) == 0u;
+    if (CC) goto step2;
+    P1 = 0u;
+    remaining = 48u;
+step1:
+    ctx.voice[(P1) >> 2] = 0u;
+    P1 += 4u;
+    if (--remaining) goto step1;
+    R3 = ctx.block[9];
+step2:
+    R0 = ctx.control[6];
+    CC = R0 <= 32767u;
+    if (CC) goto step7;
+    R0 = 0u;
+    I1 = 0u;
+    P2 = 0u;
+step3:
+    scratch[16] = I1;
+    scratch[17] = 0u;
+step4:
+    scratch[19] = R0;
+    R7 = ctx.block[7];
+    CC = R7 <= 833000000u;
+    if (!CC) R7 = 833000000u;
+    R0 = R3 & 1u;
+    CC = R0 == 0u;
+    R5 = ctx.voice[5];
+    if (!CC) goto step9;
+    CC = R5 == 0u;
+    if (!CC) goto step36;
+    P2 = 0u;
+step5:
+    ctx.stereo[(P2) >> 2] = 0u;
+    P2 += 4u;
+    R0 = R0 + 1u;
+    CC = 256u <= R0;
+    if (!CC) goto step5;
+step6:
+    return;
+step7:
+    P2 = ((R0 >> 12u) & 3u);
+    R5 = R0 >> 8u;
+    R0 = R0 >> 14u;
+    CC = P2 == 3u;
+    if (CC) goto step8;
+    goto step65;
+step8:
+    P2 = (R5 & 3u);
+    scratch[16] = 4u;
+    scratch[17] = 0u;
+    CC = P2 == 3u;
+    I1 = 4u;
+    if (!CC) goto step4;
+    P2 = 0u;
+    goto step4;
+step9:
+    R4 = signed8(get8(ctx.block, 35u));
+    I0 = R4;
+    R4 = maximum(R4, 1u);
+    R1 = (maximum((minimum(ctx.control[4], 32767u)), 0u)) + u32(-16384);
+    R1 = R1 * (u32(i32(((128u - R4) * R4)) >> 7u));
+    P0 = 127u;
+    R4 = (u32(i32((R1 << 1u)) >> 15u)) + R4;
+    R4 = minimum(R4, 127u);
+    R4 = maximum(R4, 1u);
+    scratch[18] = P2;
+    R1 = 15594515u;
+    R0 = 0u;
+    P1 = 127u;
+    B0 = P2;
+step10:
+    CC = R7 < R1;
+    P1 = P1 >> 1u;
+    if (CC) goto step11;
+    goto step63;
+step11:
+    CC = R0 < P1;
+    if (!CC) goto step15;
+    P0 = R0 + P1;
+    P0 = P0 >> 1u;
+    CC = R7 < (bankWord((272360u + (P0 << 2))));
+    if (CC) goto step14;
+    goto step62;
+step12:
+    P1 = R0 + P0;
+    P1 = P1 >> 1u;
+    CC = R7 < (bankWord((272360u + (P1 << 2))));
+    if (CC) goto step13;
+    goto step63;
+step13:
+    P0 = P1;
+step14:
+    CC = R0 < P0;
+    if (CC) goto step12;
+step15:
+    P0 = I1;
+    ctx.voice[4] = R0;
+    ctx.voice[44] = P0;
+    ctx.voice[46] = 0u;
+    ctx.voice[45] = 0u;
+    P1 = ctx.control[8];
+    R1 = u32(i32(R4) >> 4u);
+    P2 = B0;
+    B0 = R1;
+    R1 = R4 & 15u;
+    CC = P1 == 1u;
+    B1 = R1;
+    if (!CC) goto step16;
+    goto step66;
+step16:
+    CC = P1 == 0u;
+    if (CC) goto step17;
+    goto step71;
+step17:
+    CC = I1 == 0u;
+    if (CC) goto step18;
+    goto step79;
+step18:
+    ctx.voice[47] = 2u;
+step19:
+    R0 = ((((R0 << 3u) + R0) << 3u)) + 251880u;
+step20:
+    P1 = (R0 + (B0 << 3u));
+    R1 = B1;
+    I1 = (signed16(bank[(P1) >> 1]));
+    R1 = u32(i32(((((((signed16(bank[(P1 + 8u) >> 1]))) - I1)) * R1) << 11u)) >> 15u);
+    ctx.voice[10] = ((u32(i32((ctx.control[9] * (R1 + I1))) >> 15u)) << 12u);
+    ctx.voice[14] = 0u;
+    I1 = (signed16(bank[(P1 + 2u) >> 1]));
+    P3 = (signed16(bank[(P1 + 10u) >> 1]));
+    R1 = B1;
+    R0 = (P3 - I1);
+    R0 = R0 * R1;
+    P3 = ctx.control[9];
+    R0 = R0 << 11u;
+    R1 = I1;
+    R0 = u32(i32(R0) >> 15u);
+    R0 = R0 + R1;
+    R1 = ctx.control[8];
+    CC = R1 == 1u;
+    I2 = P3;
+    if (!CC) goto step21;
+    goto step70;
+step21:
+    CC = R1 == 2u;
+    if (!CC) goto step22;
+    goto step78;
+step22:
+    CC = R1 == 3u;
+    R1 = 32768u;
+    if (CC) R1 = 45056u;
+step23:
+    ctx.voice[11] = ((u32(i32(((u32(i32((R0 * R1)) >> 15u)) * I2)) >> 15u)) << 12u);
+    ctx.voice[15] = 0u;
+    I1 = (signed16(bank[(P1 + 4u) >> 1]));
+    P3 = (signed16(bank[(P1 + 12u) >> 1]));
+    R1 = B1;
+    R0 = (P3 - I1);
+    R0 = R0 * R1;
+    P3 = ctx.control[9];
+    R0 = R0 << 11u;
+    R1 = I1;
+    R0 = u32(i32(R0) >> 15u);
+    R0 = R0 + R1;
+    R1 = ctx.control[8];
+    CC = R1 == 1u;
+    I2 = P3;
+    if (!CC) goto step24;
+    goto step72;
+step24:
+    CC = R1 == 2u;
+    if (!CC) goto step25;
+    goto step80;
+step25:
+    CC = R1 == 3u;
+    R1 = 32768u;
+    if (CC) R1 = 45056u;
+step26:
+    ctx.voice[12] = ((u32(i32(((u32(i32((R0 * R1)) >> 15u)) * I2)) >> 15u)) << 12u);
+    R1 = signed16(bank[(P1 + 14u) >> 1]);
+    ctx.voice[16] = 0u;
+    R0 = signed16(bank[(P1 + 6u) >> 1]);
+    P3 = R0;
+    R1 = R1 - R0;
+    R1 = R1 * B1;
+    R1 = R1 << 11u;
+    R0 = P3;
+    R1 = u32(i32(R1) >> 15u);
+    R1 = R1 + R0;
+    R0 = ctx.control[8];
+    CC = R0 == 1u;
+    P0 = ctx.control[9];
+    if (!CC) goto step27;
+    goto step76;
+step27:
+    CC = R0 == 2u;
+    if (!CC) goto step28;
+    goto step81;
+step28:
+    CC = R0 == 3u;
+    R0 = 45056u;
+    if (!CC) R0 = 32768u;
+step29:
+    ctx.voice[13] = ((u32(i32(((u32(i32((R0 * R1)) >> 15u)) * P0)) >> 15u)) << 12u);
+    R0 = R7 << 4u;
+    R0 = R0 - R7;
+    R0 = R0 << 6u;
+    R0 = R0 - R7;
+    R0 = R0 << 4u;
+    R0 = R0 - R7;
+    ctx.voice[17] = 0u;
+    P1 = R0;
+    P0 = I0;
+    ctx.voice[2] = ((P1 + 0xadbc1241u) + (((((P0 + (P0 << 2))) << 8u)) - I0));
+    R1 = (u32(i32(((maximum((minimum(ctx.control[0], 32767u)), 0u)))) >> 8u));
+    R1 = R1 + 48u;
+    R1 = R1 * R4;
+    R1 = u32(i32(R1) >> 6u);
+    ctx.voice[8] = R1;
+    R0 = ctx.control[8];
+    CC = R0 == 1u;
+    if (!CC) goto step30;
+    goto step69;
+step30:
+    CC = R0 == 2u;
+    if (!CC) goto step31;
+    goto step73;
+step31:
+    CC = R0 == 3u;
+    R0 = 10348u;
+    if (!CC) R0 = 4096u;
+step32:
+    R1 = R1 * R0;
+    R4 = ctx.voice[31];
+    R1 = u32(i32(R1) >> 12u);
+    ctx.voice[35] = R4;
+    CC = R5 == 0u;
+    R4 = ctx.voice[32];
+    ctx.voice[8] = R1;
+    ctx.voice[9] = 0u;
+    ctx.voice[0] = 0u;
+    ctx.voice[3] = 0u;
+    ctx.voice[6] = 0u;
+    ctx.voice[7] = 0u;
+    ctx.voice[36] = R4;
+    if (!CC) goto step35;
+    CC = P2 == 2u;
+    if (!CC) goto step33;
+    goto step77;
+step33:
+    ctx.voice[22] = 0u;
+    CC = P2 == 0u;
+    if (!CC) R5 = 1048544u;
+step34:
+    ctx.voice[24] = R5;
+    ctx.voice[23] = (maximum((minimum(ctx.control[2], 32767u)), 0u));
+step35:
+    R2 = R2 * R1;
+    ctx.voice[26] = 0u;
+    ctx.voice[25] = 0u;
+    R2 = u32(i32(R2) >> 15u);
+    ctx.voice[5] = 1u;
+    ctx.voice[8] = R2;
+step36:
+    CC = (R3 & 2u) == 0u;
+    if (CC) goto step37;
+    CC = ctx.voice[6] == 0u;
+    if (!CC) goto step37;
+    ctx.voice[6] = 1u;
+step37:
+    CC = ctx.voice[37] == 0u;
+    if (!CC) goto step38;
+    goto step60;
+step38:
+    ctx.voice[37] = 0u;
+    ctx.stereo[0] = ctx.voice[33];
+    ctx.stereo[1] = ctx.voice[34];
+    R5 = 1u;
+    P1 = ctx.voice[3];
+step39:
+    R3 = R7 << 1u;
+    scratch[14] = 0u;
+    scratch[12] = R3;
+    scratch[15] = R7;
+    scratch[13] = P2;
+    scratch[11] = 0u;
+step40:
+    CC = (P1 & 31u) == 0u;
+    if (CC) goto step56;
+step41:
+    P0 = (R5 << 3u);
+    R0 = R5;
+    R0 &= ~1u;
+    R0 = 0u + R0;
+    P0 = 0u + P0;
+    P2 = R0;
+    R6 = ctx.voice[0];
+    I0 = (signed16(ctx.key[(P2) >> 1]));
+    FP = (R6 >> 22u);
+    R0 = R6 >> 7u;
+    R0 = R0 & 32767u;
+    FP = 272868u + (FP << 1);
+    R1 = signed16(bank[(FP) >> 1]);
+    R1 = signed16(R1);
+    R2 = signed16(bank[(FP + 2u) >> 1]);
+    R2 = R2 - R1;
+    R2 = R2 * R0;
+    R0 = (1610612736u + R6) << 1;
+    R2 = u32(i32(R2) >> 15u);
+    R2 = R2 + R1;
+    FP = (R0 >> 22u);
+    R0 = R0 >> 7u;
+    R0 = R0 & 32767u;
+    FP = 272868u + (FP << 1);
+    R7 = signed16(bank[(FP) >> 1]);
+    R7 = signed16(R7);
+    R1 = signed16(bank[(FP + 2u) >> 1]);
+    R1 = R1 - R7;
+    FP = R6;
+    R1 = R1 * R0;
+    R1 = u32(i32(R1) >> 15u);
+    R1 = R1 + R7;
+    FP = FP + (FP << 1);
+    M1 = R1;
+    R1 = FP;
+    R0 = R1 >> 22u;
+    FP = ctx.voice[15];
+    P2 = R0;
+    R1 = R1 >> 7u;
+    R1 = R1 & 32767u;
+    B3 = FP;
+    FP = ctx.voice[16];
+    P2 = 272868u + (P2 << 1);
+    R7 = signed16(bank[(P2) >> 1]);
+    R7 = signed16(R7);
+    R7 = (u32(i32((((signed16(bank[(P2 + 2u) >> 1])) - R7) * R1)) >> 15u)) + R7;
+    I2 = ctx.voice[45];
+    R0 = (268435456u + R6) << 2;
+    R0 = R0 + I2;
+    P2 = (R0 >> 22u);
+    R0 = R0 >> 7u;
+    R0 = R0 & 32767u;
+    P2 = 272868u + (P2 << 1);
+    R4 = signed16(bank[(P2) >> 1]);
+    R4 = signed16(R4);
+    R1 = signed16(bank[(P2 + 2u) >> 1]);
+    B2 = R4;
+    R0 = R0 * (R1 - R4);
+    P2 = ctx.voice[14];
+    R1 = B2;
+    R0 = u32(i32(R0) >> 15u);
+    R0 = R0 + R1;
+    ctx.voice[45] = (ctx.voice[46] + I2);
+    I3 = ctx.voice[17];
+    R2 = R2 * (u32(i32(P2) >> 12u));
+    R1 = B3;
+    R4 = M1;
+    R1 = u32(i32(R1) >> 12u);
+    R1 = R1 * R4;
+    R1 = R2 + R1;
+    R2 = FP;
+    R2 = u32(i32(R2) >> 12u);
+    R2 = R2 * R7;
+    R2 = R1 + R2;
+    R0 = R0 * (u32(i32(I3) >> 12u));
+    R0 = R2 + R0;
+    R0 = R0 + 16384u;
+    R4 = scratch[12];
+    R7 = u32(i32(R0) >> 15u);
+    ctx.voice[0] = (R6 + R4);
+    R6 = P2;
+    R0 = ctx.voice[18];
+    R0 = R0 + R6;
+    R2 = ctx.voice[20];
+    R4 = FP;
+    R1 = B3;
+    R2 = R2 + R4;
+    ctx.voice[14] = R0;
+    R0 = ctx.voice[19];
+    R0 = R0 + R1;
+    ctx.voice[16] = R2;
+    R1 = ctx.voice[21];
+    R6 = I3;
+    R2 = ctx.voice[8];
+    R1 = R1 + R6;
+    CC = R2 == 0u;
+    ctx.voice[15] = R0;
+    ctx.voice[17] = R1;
+    if (CC) goto step42;
+    R0 = (ctx.voice[2] * 1664525u) + 1013904223u;
+    ctx.voice[2] = R0;
+    R0 = R0 >> 16u;
+    R0 = R0 + u32(-32768);
+    R0 = R0 * R2;
+    R6 = ctx.voice[9];
+    R0 = u32(i32(R0) >> 15u);
+    R0 = R0 - R6;
+    R0 = u32(i32(R0) >> 2u);
+    R0 = R0 + R6;
+    ctx.voice[9] = R0;
+    R7 = R7 + R0;
+    ctx.voice[8] = (R2 - ((u32(i32(R2) >> 7u)) + 1u));
+step42:
+    R1 = ctx.voice[25];
+    R0 = u32(i32(R1) >> 4u);
+    R2 = ctx.voice[26];
+    R0 = R7 - R0;
+    R0 = R0 + R1;
+    R1 = u32(i32(R2) >> 2u);
+    R1 = R7 - R1;
+    R1 = R1 + R2;
+    ctx.voice[26] = R1;
+    R1 = u32(i32(R1) >> 2u);
+    R1 = R1 - R7;
+    R4 = ctx.voice[22];
+    ctx.voice[25] = R0;
+    R0 = u32(i32(R0) >> 5u);
+    R6 = u32(i32(R4) >> 5u);
+    R0 = R0 + R1;
+    FP = ctx.voice[24];
+    R0 = R0 * R6;
+    R0 = u32(i32(R0) >> 15u);
+    R0 = R1 - R0;
+    R0 = R0 * (u32(i32(FP) >> 5u));
+    R0 = u32(i32(R0) >> 15u);
+    R0 = R0 + R7;
+    R7 = ctx.voice[39];
+    B1 = R7;
+    ctx.voice[22] = (ctx.voice[42] + R4);
+    R2 = ctx.voice[43];
+    R2 = R2 + FP;
+    R6 = R7;
+    R4 = B1;
+    ctx.voice[24] = R2;
+    R2 = ctx.voice[41];
+    R2 = R2 + R4;
+    R6 = u32(i32(R6) >> 5u);
+    R4 = magnitude(R0);
+    R1 = ctx.voice[38];
+    ctx.voice[39] = R2;
+    R4 = R4 - R6;
+    R2 = ctx.voice[40];
+    R2 = R2 + R1;
+    CC = i32(R4) <= i32(0u);
+    R7 = u32(i32(R1) >> 5u);
+    ctx.voice[38] = R2;
+    if (CC) goto step55;
+    CC = i32(R6) <= i32(R4);
+    if (CC) goto step57;
+    R2 = u32(i32(R4) >> 2u);
+step43:
+    R2 = R6 + R2;
+    R4 = u32(i32(R4) >> 4u);
+    CC = i32(R0) < i32(0u);
+    R4 = R2 + R4;
+    if (CC) goto step52;
+step44:
+    R6 = R4 - R0;
+step45:
+    R1 = (u32(i32((((u32(i32(R1) >> 6u)) + 10000u) * R4)) >> 15u)) + R6;
+    R1 = R1 * R7;
+    R6 = ctx.voice[27];
+    R1 = u32(i32(R1) >> 15u);
+    R2 = R6;
+    R0 = R1 + R0;
+    R2 = u32(i32(R2) >> 5u);
+    R2 = R2 * R0;
+    R4 = ctx.voice[35];
+    R2 = u32(i32(R2) >> 15u);
+    R2 = R2 + R4;
+    R2 = R2 + I0;
+    I2 = R6;
+    R1 = magnitude(R2);
+    CC = i32(R1) <= i32(4690u);
+    if (CC) goto step46;
+    R1 = R1 + u32(-4690);
+    R1 = u32(i32(R1) >> 2u);
+    R1 = R1 + 4690u;
+    CC = i32(R2) < i32(0u);
+    R1 = minimum(R1, 5410u);
+    if (CC) goto step58;
+    R2 = R1;
+step46:
+    I1 = ctx.voice[28];
+    R7 = ctx.voice[36];
+    R1 = I1;
+    R1 = u32(i32(R1) >> 5u);
+    R1 = R1 * R0;
+    R1 = u32(i32(R1) >> 15u);
+    R1 = R1 + R7;
+    R1 = R1 + I0;
+    FP = magnitude(R1);
+    CC = i32(FP) <= i32(4690u);
+    if (CC) goto step47;
+    R0 = (((u32(i32(((FP + u32(-4690)))) >> 2u))) + 4690u);
+    CC = i32(R1) < i32(0u);
+    R0 = minimum(R0, 5410u);
+    if (CC) goto step59;
+    R1 = R0;
+step47:
+    CC = (R4 | R7) == 0u;
+    if (CC) goto step50;
+    R0 = R4 << 6u;
+    R0 = R0 - R4;
+    CC = i32(R0) < i32(0u);
+    if (!CC) goto step48;
+    R0 = R0 + 63u;
+step48:
+    ctx.voice[35] = (u32(i32(R0) >> 6u));
+    R0 = R7 << 6u;
+    R0 = R0 - R7;
+    CC = i32(R0) < i32(0u);
+    if (!CC) goto step49;
+    R0 = R0 + 63u;
+step49:
+    ctx.voice[36] = (u32(i32(R0) >> 6u));
+step50:
+    ctx.stereo[(P0) >> 2] = ((R2 + ctx.voice[31]) * 61723u);
+    ctx.stereo[(P0 + 4u) >> 2] = ((R1 + ctx.voice[32]) * 61723u);
+    ctx.voice[32] = R1;
+    R1 = R1 * 123446u;
+    ctx.voice[31] = R2;
+    ctx.voice[34] = R1;
+    R2 = R2 * 123446u;
+    ctx.voice[27] = (ctx.voice[29] + I2);
+    R0 = ctx.voice[30];
+    R0 = R0 + I1;
+    R1 = R5;
+    ctx.voice[28] = R0;
+    R1 = R1 + 1u;
+    P1 = P1 + 1u;
+    CC = 128u <= R1;
+    ctx.voice[33] = R2;
+    ctx.voice[3] = P1;
+    if (CC) goto step53;
+    ctx.stereo[(P0 + 8u) >> 2] = R2;
+    ctx.stereo[(P0 + 12u) >> 2] = ctx.voice[34];
+    R5 = R5 + 2u;
+    CC = R5 < 128u;
+    if (CC) goto step51;
+    goto step6;
+step51:
+    P1 = ctx.voice[3];
+    goto step40;
+step52:
+    R4 = -R4;
+    goto step44;
+step53:
+    R5 = R5 + 2u;
+    CC = 128u <= R5;
+    ctx.voice[37] = 1u;
+    if (!CC) goto step54;
+    goto step6;
+step54:
+    P1 = ctx.voice[3];
+    goto step40;
+step55:
+    R4 = R0;
+    R6 = 0u;
+    goto step45;
+step56:
+    scratch[3] = scratch[16];
+    R6 = scratch[13];
+    scratch[4] = 0u;
+    scratch[6] = scratch[19];
+    scratch[10] = 32767u;
+    scratch[18] = R6;
+    scratch[5] = R6;
+    R2 = scratch[15];
+    tine_envelopes(ctx, 0u, 0u, R2, scratch[3], scratch[4], scratch[5], scratch[6]);
+    P1 = ctx.voice[3];
+    goto step41;
+step57:
+    R2 = B1;
+    R2 = u32(i32(R2) >> 7u);
+    goto step43;
+step58:
+    R2 = -R1;
+    goto step46;
+step59:
+    R1 = -R0;
+    goto step47;
+step60:
+    R2 = P2;
+    P1 = ctx.voice[3];
+    R0 = P1 & 31u;
+    P0 = (R0 | R2);
+    CC = P0 == 0u;
+    if (!CC) goto step74;
+    CC = ctx.control[2] == 0u;
+    if (!CC) goto step61;
+    CC = ctx.control[3] == 0u;
+    if (!CC) goto step61;
+    CC = i32((ctx.control[0] + ctx.control[1])) <= i32(40960u);
+    if (!CC) goto step61;
+    CC = ((ctx.voice[23] | ctx.voice[24]) | ctx.voice[38]) == 0u;
+    if (!CC) goto step61;
+    CC = ctx.voice[7] == 0u;
+    if (CC) goto step83;
+    CC = ctx.voice[27] == 1048576u;
+    if (CC) goto step82;
+step61:
+    scratch[3] = scratch[16];
+    scratch[4] = 0u;
+    R0 = scratch[19];
+    scratch[18] = P2;
+    scratch[5] = P2;
+    scratch[6] = R0;
+    R2 = R7;
+    tine_envelopes(ctx, 0u, 0u, R2, scratch[3], scratch[4], scratch[5], scratch[6]);
+    scratch[3] = 0u;
+    R1 = R7;
+    tine_mix(ctx, 0u, R1, 0u, scratch[3]);
+    scratch[3] = scratch[16];
+    scratch[4] = 0u;
+    scratch[5] = scratch[18];
+    scratch[6] = scratch[19];
+    R2 = R7;
+    tine_envelopes(ctx, 0u, 0u, R2, scratch[3], scratch[4], scratch[5], scratch[6]);
+    R1 = R7;
+    scratch[3] = 64u;
+    tine_mix(ctx, 0u, R1, 512u, scratch[3]);
+    goto step6;
+step62:
+    R0 = P0;
+    P0 = P1;
+    P1 = R0;
+step63:
+    R0 = P1;
+    R0 = R0 + 1u;
+    CC = R0 < P0;
+    if (CC) goto step64;
+    goto step15;
+step64:
+    P1 = R0 + P0;
+    R1 = bankWord((272360u + ((P1 >> 1u) << 2)));
+    goto step10;
+step65:
+    I1 = (R5 & 1u);
+    goto step3;
+step66:
+    R1 = 3u;
+step67:
+    ctx.voice[47] = R1;
+    CC = I1 == 0u;
+    if (!CC) goto step68;
+    goto step19;
+step68:
+    R0 = ((((R0 << 3u) + R0) << 3u)) + 262120u;
+    goto step20;
+step69:
+    R0 = 1466u;
+    goto step32;
+step70:
+    R1 = 18022u;
+    goto step23;
+step71:
+    R1 = 0u;
+    goto step67;
+step72:
+    R1 = 18022u;
+    goto step26;
+step73:
+    R0 = 6769u;
+    goto step32;
+step74:
+    CC = R0 == 0u;
+    R5 = 0u;
+    if (CC) goto step75;
+    goto step39;
+step75:
+    goto step61;
+step76:
+    R0 = 18022u;
+    goto step29;
+step77:
+    R5 = 1048544u;
+    ctx.voice[22] = 1048544u;
+    goto step34;
+step78:
+    R1 = 40960u;
+    goto step23;
+step79:
+    ctx.voice[47] = 0u;
+    goto step68;
+step80:
+    R1 = 40960u;
+    goto step26;
+step81:
+    R0 = 40960u;
+    goto step29;
+step82:
+    CC = ctx.voice[28] == 1048576u;
+    if (!CC) goto step61;
+step83:
+    R3 = R7 << 1u;
+    scratch[12] = 12u;
+    scratch[14] = 20u;
+    scratch[15] = 24u;
+    scratch[11] = R3;
+    scratch[13] = 16u;
+    R5 = P0;
+step84:
+    scratch[18] = 0u;
+    scratch[3] = scratch[16];
+    R2 = R7;
+    scratch[4] = 0u;
+    R4 = R5;
+    scratch[5] = 0u;
+    scratch[6] = scratch[19];
+    scratch[10] = 32767u;
+    tine_envelopes(ctx, 0u, 0u, R2, scratch[3], scratch[4], scratch[5], scratch[6]);
+    P2 = 0u + ((R5 << 3u));
+    scratch[9] = 0u;
+    scratch[8] = R7;
+    scratch[7] = 0u;
+    remaining = 32u;
+step85:
+    R0 = R4;
+    R0 &= ~1u;
+    P4 = (0u + R0);
+    R0 = ctx.voice[0];
+    R2 = R0 >> 22u;
+    R1 = signed16(ctx.key[(P4) >> 1]);
+    R3 = signed16(bank[((272868u + (R2 << 1))) >> 1]);
+    P4 = R2;
+    M2 = R3;
+    R2 = signed16(bank[((272868u + (P4 << 1)) + 2u) >> 1]);
+    R2 = R2 - R3;
+    R2 = R2 * ((R0 >> 7u) & 32767u);
+    R3 = (1610612736u + R0) << 1;
+    R2 = u32(i32(R2) >> 15u);
+    R7 = M2;
+    R7 = R2 + R7;
+    R2 = R3 >> 22u;
+    P4 = R2;
+    R3 = R3 >> 7u;
+    M2 = R7;
+    R6 = signed16(bank[((272868u + (P4 << 1))) >> 1]);
+    P4 = R2;
+    M3 = R6;
+    R2 = signed16(bank[((272868u + (P4 << 1)) + 2u) >> 1]);
+    P4 = R0;
+    R2 = R2 - R6;
+    R2 = R2 * (R3 & 32767u);
+    R3 = (P4 + (P4 << 1));
+    R2 = u32(i32(R2) >> 15u);
+    R7 = M3;
+    R7 = R2 + R7;
+    R2 = R3 >> 22u;
+    P4 = R2;
+    R3 = R3 >> 7u;
+    M3 = R7;
+    R6 = signed16(bank[((272868u + (P4 << 1))) >> 1]);
+    P4 = R2;
+    M1 = R6;
+    R2 = signed16(bank[((272868u + (P4 << 1)) + 2u) >> 1]);
+    R2 = R2 - R6;
+    R2 = R2 * (R3 & 32767u);
+    R7 = M1;
+    R7 = (u32(i32(R2) >> 15u)) + R7;
+    R6 = ctx.voice[45];
+    R2 = (268435456u + R0) << 2;
+    R2 = R2 + R6;
+    R3 = R2 >> 22u;
+    P4 = R3;
+    B1 = R3;
+    M1 = R7;
+    R2 = R2 >> 7u;
+    B0 = (signed16(bank[((272868u + (P4 << 1))) >> 1]));
+    R3 = signed16(bank[((272868u + (B1 << 1)) + 2u) >> 1]);
+    P4 = ctx.voice[16];
+    B3 = (R3 - B0);
+    R2 = R2 & 32767u;
+    R3 = B0;
+    R3 = (u32(i32((R2 * B3)) >> 15u)) + R3;
+    R2 = ctx.voice[46];
+    R2 = R2 + R6;
+    B2 = ctx.voice[14];
+    R7 = ctx.voice[15];
+    ctx.voice[45] = R2;
+    R2 = R7;
+    B3 = R3;
+    B1 = R7;
+    R3 = M3;
+    R2 = u32(i32(R2) >> 12u);
+    R7 = B2;
+    R2 = R2 * R3;
+    R2 = R2 + ((u32(i32(R7) >> 12u)) * M2);
+    R7 = P4;
+    R3 = M1;
+    R7 = u32(i32(R7) >> 12u);
+    R7 = R7 * R3;
+    R6 = ctx.voice[17];
+    R3 = B3;
+    R2 = R2 + R7;
+    R7 = u32(i32(R6) >> 12u);
+    R7 = R7 * R3;
+    R0 = scratch[11] + R0;
+    R2 = R2 + R7;
+    R2 = R2 + 16384u;
+    ctx.voice[0] = R0;
+    R7 = B2;
+    R0 = ctx.voice[18];
+    R0 = R0 + R7;
+    R3 = B1;
+    ctx.voice[14] = R0;
+    R0 = ctx.voice[19];
+    R0 = R0 + R3;
+    R7 = P4;
+    ctx.voice[15] = R0;
+    P4 = ctx.voice[2];
+    ctx.voice[16] = (ctx.voice[20] + R7);
+    ctx.voice[17] = (ctx.voice[21] + R6);
+    R0 = P4;
+    R0 = R0 * 1664525u;
+    R3 = ctx.voice[8];
+    R0 = R0 + 1013904223u;
+    CC = R3 == 0u;
+    if (!CC) P4 = R0;
+    R0 = R0 >> 16u;
+    R0 = R0 + u32(-32768);
+    R0 = R0 * R3;
+    R6 = ctx.voice[9];
+    R0 = u32(i32(R0) >> 15u);
+    R0 = R0 - R6;
+    R7 = u32(i32(R3) >> 7u);
+    R0 = u32(i32(R0) >> 2u);
+    CC = R3 == 0u;
+    R0 = R0 + R6;
+    R7 = R7 + 1u;
+    if (!CC) R6 = R0;
+    R7 = R3 - R7;
+    CC = R3 == 0u;
+    if (CC) R7 = R3;
+    R2 = u32(i32(R2) >> 15u);
+    CC = R3 == 0u;
+    ctx.voice[2] = P4;
+    ctx.voice[9] = R6;
+    R0 = R0 + R2;
+    ctx.voice[8] = R7;
+    R3 = ctx.voice[25];
+    if (CC) R0 = R2;
+    R2 = u32(i32(R3) >> 4u);
+    R2 = R0 - R2;
+    R2 = R2 + R3;
+    R3 = ctx.voice[26];
+    ctx.voice[25] = R2;
+    R2 = u32(i32(R3) >> 2u);
+    R2 = R0 - R2;
+    R2 = R2 + R3;
+    P4 = ctx.voice[35];
+    R3 = ctx.voice[42];
+    ctx.voice[26] = R2;
+    ctx.voice[22] = (ctx.voice[22] + R3);
+    ctx.voice[39] = (ctx.voice[39] + ctx.voice[41]);
+    R3 = P4 + R0;
+    R3 = R3 + R1;
+    R6 = magnitude(R3);
+    M1 = R6;
+    R2 = R6 + u32(-4690);
+    R2 = u32(i32(R2) >> 2u);
+    R2 = R2 + 4690u;
+    R2 = minimum(R2, 5410u);
+    R6 = (i32(M1) <= i32(4690u));
+    R6 ^= 1u;
+    B1 = R6;
+    R7 = -R2;
+    R6 = ~R3;
+    B3 = R7;
+    CC = (B1 & (R6 >> 31u)) == 0u;
+    B0 = P4;
+    if (!CC) goto step86;
+    CC = i32(M1) <= i32(4690u);
+    if (!CC) goto step86;
+    R2 = R3;
+step86:
+    CC = (B1 & (R3 >> 31u)) == 0u;
+    R3 = ctx.voice[36];
+    R0 = R3 + R0;
+    R0 = R0 + R1;
+    R1 = magnitude(R0);
+    M1 = R1;
+    R7 = B3;
+    R1 = R1 + u32(-4690);
+    if (!CC) R2 = R7;
+    R1 = u32(i32(R1) >> 2u);
+    R1 = R1 + 4690u;
+    R1 = minimum(R1, 5410u);
+    R7 = (i32(M1) <= i32(4690u));
+    R7 ^= 1u;
+    B1 = R7;
+    R6 = -R1;
+    R7 = ~R0;
+    B3 = R6;
+    CC = (B1 & (R7 >> 31u)) == 0u;
+    if (!CC) goto step87;
+    CC = i32(M1) <= i32(4690u);
+    if (!CC) goto step87;
+    R1 = R0;
+step87:
+    CC = (B1 & (R0 >> 31u)) == 0u;
+    B1 = (R3 | B0);
+    R0 = B0;
+    R0 = R0 << 6u;
+    R6 = B0;
+    P4 = B3;
+    R0 = R0 - R6;
+    if (!CC) R1 = P4;
+    CC = i32(R0) < i32(0u);
+    if (!CC) goto step88;
+    R0 = R0 + 63u;
+step88:
+    CC = B1 == 0u;
+    R0 = u32(i32(R0) >> 6u);
+    P4 = B0;
+    if (CC) R0 = P4;
+    ctx.voice[35] = R0;
+    R0 = R3 << 6u;
+    R0 = R0 - R3;
+    CC = i32(R0) < i32(0u);
+    if (!CC) goto step89;
+    R0 = R0 + 63u;
+step89:
+    R6 = B1;
+    R0 = u32(i32(R0) >> 6u);
+    CC = R6 == 0u;
+    if (CC) R0 = R3;
+    ctx.voice[36] = R0;
+    ctx.stereo[(P2) >> 2] = ((R2 + ctx.voice[31]) * 61723u);
+    ctx.stereo[(P2 + 4u) >> 2] = ((R1 + ctx.voice[32]) * 61723u);
+    ctx.voice[32] = R1;
+    R1 = R1 * 123446u;
+    ctx.voice[31] = R2;
+    ctx.voice[34] = R1;
+    R2 = R2 * 123446u;
+    ctx.voice[27] = (ctx.voice[27] + ctx.voice[29]);
+    ctx.voice[28] = (ctx.voice[28] + ctx.voice[30]);
+    ctx.voice[3] = (ctx.voice[3] + 1u);
+    ctx.voice[33] = R2;
+    ctx.stereo[(P2 + 8u) >> 2] = R2;
+    ctx.stereo[(P2 + 12u) >> 2] = ctx.voice[34];
+    R4 = R4 + 2u;
+    P2 = P2 + 16u;
+    if (--remaining) goto step85;
+    R5 = R5 + 64u;
+    CC = R5 == 128u;
+    R7 = scratch[8];
+    if (!CC) goto step84;
+    goto step6;
+}
+}

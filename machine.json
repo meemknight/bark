@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "title": "Bark by midnight94 (OP-XY port)",
+  "description": "Turn a velvet Rhodes chord into a bark that cuts the mix. Six electric pianos come alive with different mallets, voicings, amp breakup and tremolo.",
+  "graphics": {
+    "grayscale": "panel.grayscale.svg.fragment"
+  },
+  "presets": "presets"
+}
